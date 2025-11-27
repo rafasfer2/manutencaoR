@@ -36,3 +36,35 @@
 #' }
 #' @source Dados internos da empresa (confidencial), processados para fins didáticos.
 "ciclo_transporte"
+
+#' Histórico Diário de Indicadores (2020-2022)
+#'
+#' Dataset agregado diariamente contendo KPIs de disponibilidade, utilização,
+#' produção e detalhamento de horas para frotas de carga e transporte.
+#'
+#' @format Um data frame com as seguintes variáveis principais:
+#' \describe{
+#'   \item{data}{Data do registro.}
+#'   \item{id_equipamento}{Identificador anonimizado do equipamento.}
+#'   \item{DF}{Disponibilidade Física (%).}
+#'   \item{UF}{Utilização Física (%).}
+#'   \item{HC}{Horas Calendário.}
+#'   \item{HD}{Horas Disponíveis.}
+#'   \item{HT}{Horas Trabalhadas.}
+#'   \item{HM}{Horas Totais de Manutenção.}
+#'   \item{HMC}{Horas de Manutenção Corretiva.}
+#'   \item{HMP}{Horas de Manutenção Preventiva.}
+#'   \item{MPS}{Preventiva Sistemática.}
+#'   \item{MPNS}{Preventiva Não Sistemática.}
+#'   \item{HEF}{Horas Efetivas.}
+#'   \item{HO}{Horas Ociosas.}
+#'   \item{massa_contabil}{Massa total movimentada no dia (ton).}
+#'   \item{num_viagens}{Número total de viagens.}
+#'   \item{produtividade}{Produtividade horária (ton/h).}
+#'   \item{dmt}{Distância Média de Transporte (km).}
+#'   \item{dist_total}{Distância total percorrida (km).}
+#'   \item{vel_media}{Velocidade média global (km/h).}
+#'   \item{...}{Diversas outras variáveis de tempos médios e faixas de carga.}
+#' }
+#' @source Dados internos anonimizados de operação mineira (2020-2022).
+"indicadores_diarios"
